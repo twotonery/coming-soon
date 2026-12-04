@@ -1,12 +1,12 @@
 {
   "sections": {
     "about": true,
+    "faq": true,
     "founder": true,
-    "work": true,
-    "services": true,
     "pricing": true,
+    "services": true,
     "testimonials": true,
-    "faq": true
+    "work": false
   },
   "hero": {
     "media": {
@@ -19,7 +19,7 @@
     "dedicated": "/figma/hero.png"
   },
   "founder": {
-    "portrait": "/founder/portrait.jpg",
+    "portrait": "/cms/7fb80e8aa18cdba960913f4aea018aab.jpg",
     "quote": "Good design has never been just about making things. It’s about knowing what to make, why it matters, and when it’s right.\n\nAI is another tool in the process. Taste is what guides it.",
     "name": "Regina"
   },
@@ -89,7 +89,7 @@
   "testimonials": [
     {
       "id": "main",
-      "quote": "We came in with a long list of features and no clear story. Twotonery helped us step back, figure out what actually mattered to our users, and build around that. The result is a product that feels focused and intentional. Our team still references the thinking from those early workshops.",
+      "quote": "We could raise a request knowing Regina would take ownership, keep us informed, and see it through to completion.  She made the whole process very straightforward.",
       "name": "John Doe",
       "role": "Founder of Lorem Ipsum",
       "photo": "/figma/face-main.jpg",
